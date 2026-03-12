@@ -1,0 +1,69 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f9f9f9;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 20px;
+background:white;
+border-bottom:1px solid #ddd;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:red;
+}
+
+.header input{
+width:40%;
+padding:8px;
+}
+
+.container{
+display:flex;
+}
+
+.sidebar{
+width:200px;
+background:white;
+padding:15px;
+border-right:1px solid #ddd;
+height:100vh;
+}
+
+.sidebar p{
+padding:10px;
+cursor:pointer;
+}
+
+.sidebar p:hover{
+background:#eee;
+}
+
+.videos{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:20px;
+flex:1;
+}
+
+.video-card{
+background:white;
+padding:10px;
+border-radius:5px;
+}
+
+.video-card img{
+width:100%;
+border-radius:5px;
+}
+
+.video-card h4{
+margin:5px 0;
+}
